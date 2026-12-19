@@ -1,0 +1,208 @@
+{
+  "name": {
+    "first": "David Osas",
+    "last": "Aituayuwa",
+    "full": "David Osas Aituayuwa"
+  },
+  "email": "davidosas011@gmail.com",
+  "tagline": "Full Stack Software Developer passionate about designing and building scalable, reliable, and high-performance digital solutions.",
+  "description": "1. Engineering Scalable Solutions for Real-World Problems.",
+  "roles": {
+    "short": "Software Developer",
+    "detailed": "Full-Stack Engineer · System Design "
+  },
+  "location": {
+    "based": "Nigeria",
+    "availability": "Worldwide"
+  },
+  "available": true,
+  "bio": "Full Stack Engineer with 3+ years of experience building scalable web and high-performance digital systems using (React + TypeScript) & (Java /SpringBoot). Specialized in microservices, high performance APIs, and production ready architectures with a strong focus on scalability, performance, and clean system design. Experienced across the full stack from frontend architecture to backend systems, Redis caching and async processing.",
+  "stats": [
+    {
+      "value": "3+",
+      "label": "Years Experience"
+    },
+    {
+      "value": "20+",
+      "label": "Projects Completed"
+    },
+    {
+      "value": "3",
+      "label": "Companies"
+    }
+  ],
+  "skills": [
+    "Full Stack Engineer",
+    "Problem Solver",
+    "System Designer",
+    "Microservices",
+    "Open Source",
+    "API Architect"
+  ],
+  "experience": [
+    {
+      "id": 1,
+      "role": "Frontend Engineer",
+      "company": "FoodieBanc",
+      "companyShort": "FOODIEBANC",
+      "type": "Onsite",
+      "location": "Lagos, Nigeria",
+      "period": "Jun 2026",
+      "periodEnd": "Present",
+      "bullets": [
+        "Designed and developed a comprehensive Admin Portal interface, building a structured, responsive, and user-friendly dashboard to support administrative operations and improve internal workflow management.",
+        "Collaborated with other developers in a team-based development environment, contributing to the development and integration of multiple back-office modules, including Dashboard, Customer Management, Order Management, Restaurant Management, Branches, Deliveries, Payments, Settlements, KYC, and Support.",
+        "Worked on integrating RESTful APIs into the frontend application, implementing reusable API service layers, custom React Query hooks, centralized query keys, and structured TypeScript interfaces to ensure efficient data fetching, caching, and state synchronization."
+      ],
+      "desc": "Worked on frontend development using React.js, TypeScript, and Tailwind CSS. Built reusable UI components, optimized application performance, and developed dashboards, admin panels, and REST APIs.",
+      "tech": [
+        "React.js",
+        "TypeScript",
+        "Tailwind CSS"
+      ]
+    },
+    {
+      "id": 2,
+      "role": "Full Stack Developer",
+      "company": "Rubels and Angels Restaurant",
+      "companyShort": "R & A",
+      "type": "Hybrid",
+      "location": "Ikeja, Lagos, Nigeria",
+      "period": "Jan 2025",
+      "periodEnd": "Aug 2025",
+      "bullets": [
+        "Redesigned and enhanced the restaurant's web platform, developing responsive frontend interfaces and contributing to application functionality to improve usability, performance, and customer experience.",
+        "Collaborated with the development team to implement an AI-powered chatbot, integrating frontend interactions with backend services to enable intelligent menu exploration, food recommendations, and automated customer assistance.",
+        "Contributed to developing online food ordering and delivery functionalities, integrating restaurant menu data, order processing workflows, and third-party delivery services, including Glovo and Chowdeck, to support seamless order management.",
+        "Worked across frontend and backend components to integrate application features, connect APIs, handle data exchange, and improve the reliability and functionality of the restaurant's digital platform."
+      ],
+      "desc": "Contributed to full-stack development of a restaurant platform, building responsive interfaces, integrating backend services and APIs, implementing AI-powered customer support, and developing online food ordering and delivery functionalities.",
+      "tech": [
+        "React.js",
+        "TypeScript",
+        "Tailwind CSS",
+        "Java / Spring Boot",
+        "PostgreSQL",
+        "AWS"
+      ]
+    },
+    {
+      "id": 3,
+      "role": "Backend Engineer",
+      "company": "Sandwich AI",
+      "companyShort": "Sandwich AI",
+      "type": "Remote",
+      "location": "Surulere, Lagos, Nigeria",
+      "period": "Sep 2025",
+      "periodEnd": "May 2026",
+      "bullets": [
+        "Contributed to the design and development of backend services and RESTful APIs powering Sandwich AI, supporting core application functionalities and seamless communication between the frontend and backend systems.",
+        "Implemented backend business logic and service-layer functionalities, ensuring efficient processing of application requests, data validation, and reliable execution of core operations.",
+        "Worked on database design, entity relationships, and data persistence, ensuring structured data management and efficient interaction with the application's database.",
+        "Developed and integrated API endpoints for managing application resources, handling client requests, processing responses, and maintaining consistency across interconnected modules."
+      ],
+      "desc": "Contributed to backend engineering of Sandwich AI, developing RESTful APIs, implementing business logic, designing database structures, and building scalable service-layer components to support reliable application functionality and seamless frontend integration.",
+      "tech": [
+        "Java / Spring Boot",
+        "Spring Security",
+        "RESTful APIs",
+        "PostgreSQL",
+        "Hibernate/JPA",
+        "JWT",
+        "Git/GitHub"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": 1,
+      "title": "ArtGenio",
+      "subtitle": "AI Prompt Marketplace & Creator Platform",
+      "type": "SaaS",
+      "link": "https://artgenio.com/",
+      "image": "/assets/project-artgenio.png",
+      "tech": [
+        "Next.js",
+        "MongoDB",
+        "NextAuth",
+        "Google Gemini API",
+        "Razorpay",
+        "PayPal"
+      ],
+      "desc": "Full-scale AI-powered marketplace for influencers and businesses. Features a subscription-based Creator Hub with 6 AI tools,Payment integration support for both international and domestic payments, scalable backend with MongoDB, and a complete admin dashboard for managing users, prompts, and analytics."
+    },
+    {
+      "id": 2,
+      "title": "EasyFolio",
+      "subtitle": "Multi-User Portfolio Platform",
+      "type": "Platform",
+      "link": "https://easyfolio.wuwb.in",
+      "image": "/assets/project-easyfolio.png",
+      "tech": [
+        "Next.js",
+        "TypeScript",
+        "Drizzle ORM",
+        "Turso (libSQL)",
+        "NextAuth",
+        "Cloudinary"
+      ],
+      "desc": "Full-stack multi-user portfolio platform enabling dynamic, database-driven portfolios with multiple themes. Role-based admin system, real-time content editing, PDF CV parsing, portfolio completion tracking."
+    }
+  ],
+  "publications": [
+    {
+      "id": 1,
+      "title": "Building a Real-Time Multiplayer Tic Tac Toe with Next.js & Socket.IO",
+      "platform": "Medium",
+      "year": "2026",
+      "link": "https://medium.com/@vaibhavkhushalani/building-a-real-time-multiplayer-tic-tac-toe-with-next-js-socket-io-open-source-fc0804a940a5",
+      "desc": "Deep dive into building a real-time multiplayer game using WebSockets and a server-authoritative architecture. Covers room-based communication, state synchronization, and handling real-time events using Socket.IO."
+    },
+    {
+      "id": 2,
+      "title": "Optimizing Node.js Performance with Clustering",
+      "platform": "Medium",
+      "year": "2025",
+      "link": "https://medium.com/@vaibhavkhushalani/optimizing-node-js-performance-with-clustering-88e5a9651c9b",
+      "desc": "Explains how to improve Node.js performance using clustering to utilize multi-core systems. Covers process management, scaling strategies, and performance optimization techniques."
+    },
+    {
+      "id": 3,
+      "title": "Stripe Subscriptions Simplified with React & Node.js",
+      "platform": "Medium",
+      "year": "2024",
+      "link": "https://medium.com/@vaibhavkhushalani/stripe-subscriptions-simplified-boosting-revenue-with-react-and-node-js-c3467169b5d7",
+      "desc": "Guide to implementing subscription-based payment systems with Stripe. Covers billing flows, recurring payments, and integration with full-stack applications."
+    },
+    {
+      "id": 4,
+      "title": "ArtGenio Creator Hub - Building AI-Powered Content Tools",
+      "platform": "Medium",
+      "year": "2026",
+      "link": "https://medium.com/@vaibhavkhushalani/artgenio-creator-hub-197ad615f4d3",
+      "desc": "Explains the architecture and implementation of an AI-powered creator platform, including prompt generation, content tools, and integration with modern AI APIs."
+    }
+  ],
+  "socials": [
+    {
+      "label": "GitHub",
+      "href": "https://github.com/David-Osas-bot"
+    },
+    {
+      "label": "LinkedIn",
+      "href": "https://www.linkedin.com/in/aituayuwa-david-901b9736b/"
+    },
+    {
+      "label": "Medium",
+      "href": "https://medium.com/@vaibhavkhushalani"
+    },
+    {
+      "label": "Instagram",
+      "href": "https://www.instagram.com/vaibhav.create"
+    },
+    {
+      "label": "YouTube",
+      "href": "https://www.youtube.com/@vaibhav.create"
+    }
+  ]
+}
