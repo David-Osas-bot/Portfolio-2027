@@ -14,17 +14,17 @@ import { FaBars, FaTimes } from 'react-icons/fa'
 
 // idx matches snap position in page.js (0=video,1=hero,2=about,3-4=projects,5=work-exp,6=publications,7=footer)
 const NAV_ITEMS = [
-  { label: 'Home',         idx: 0 },
-  { label: 'About',        idx: 2 },
-  { label: 'Projects',     idx: 3 },
-  { label: 'Experience',   idx: 5 },
+  { label: 'Home', idx: 0 },
+  { label: 'About', idx: 2 },
+  { label: 'Projects', idx: 3 },
+  { label: 'Experience', idx: 5 },
   { label: 'Publications', idx: 6 },
-  { label: 'Contact',      idx: 7 },
+  { label: 'Contact', idx: 7 },
 ]
 
-function getIST() {
-  return new Date().toLocaleTimeString('en-IN', {
-    timeZone: 'Asia/Kolkata',
+function getWAT() {
+  return new Date().toLocaleTimeString('en-US', {
+    timeZone: 'Africa/Lagos',
     hour: '2-digit',
     minute: '2-digit',
     second: '2-digit',
@@ -32,20 +32,35 @@ function getIST() {
   }).toUpperCase()
 }
 
+function openGmail(e) {
+  const isMobile = /Android|iPhone|iPad|iPod/i.test(navigator.userAgent)
+  if (isMobile) return // let the mailto: link open the Gmail app
+
+  e.preventDefault()
+  const to = encodeURIComponent(profile.email)
+  const subject = encodeURIComponent('Portfolio inquiry')
+  const body = encodeURIComponent('Hi David,\n\nI came across your portfolio and wanted to reach out about ')
+  window.open(
+    `https://mail.google.com/mail/?view=cm&fs=1&to=${to}&su=${subject}&body=${body}`,
+    '_blank',
+    'noopener,noreferrer'
+  )
+}
+
 export default function Navbar() {
-  const [time,    setTime]    = useState('')   // '' on SSR - avoids hydration mismatch
+  const [time, setTime] = useState('')   // '' on SSR - avoids hydration mismatch
   const [onIntro, setOnIntro] = useState(true)
-  const [onDark,  setOnDark]  = useState(false)
+  const [onDark, setOnDark] = useState(false)
   const [menuOpen, setMenuOpen] = useState(false)
-  const headerRef   = useRef(null)
-  const lastY       = useRef(0)
-  const hidden      = useRef(false)
-  const stopTimer   = useRef(null)
+  const headerRef = useRef(null)
+  const lastY = useRef(0)
+  const hidden = useRef(false)
+  const stopTimer = useRef(null)
 
   // Live clock - set immediately on mount, then every second
   useEffect(() => {
-    setTime(getIST())
-    const id = setInterval(() => setTime(getIST()), 1000)
+    setTime(getWAT())
+    const id = setInterval(() => setTime(getWAT()), 1000)
     return () => clearInterval(id)
   }, [])
 
@@ -62,7 +77,7 @@ export default function Navbar() {
 
     const onScroll = () => {
       const currentY = scroller.scrollTop ?? window.scrollY
-      const delta    = currentY - lastY.current
+      const delta = currentY - lastY.current
 
       const sectionIdx = Math.round(currentY / vh)
       setOnIntro(currentY < vh * 0.8)
@@ -89,10 +104,12 @@ export default function Navbar() {
     }
   }, [])
 
+
+
   return (
     <>
       <header ref={headerRef} className={`${styles.header} ${onIntro ? styles.introMode : ''} ${onDark ? styles.darkMode : ''}`}>
-        <span className={styles.time}>INDIA TIME - {time}</span>
+        <span className={styles.time}>NIGERIAN TIME (WAT) - {time}</span>
 
         <NavigationMenu className={styles.navMenu}>
           <NavigationMenuList className="flex gap-6">
@@ -118,7 +135,8 @@ export default function Navbar() {
         </NavigationMenu>
 
         <a
-          href={`mailto:${profile.email}`}
+          href={`mailto:${profile.email}?subject=Hello%20David`}
+          onClick={openGmail}
           className={`${styles.emailBtn} rounded-full text-xs font-semibold px-5 h-8`}
         >
           Email me
@@ -153,9 +171,9 @@ export default function Navbar() {
             </button>
           ))}
           <a
-            href={`mailto:${profile.email}`}
+            href={`mailto:${profile.email}?subject=Hello%20David`}
             className={styles.mobileMailLink}
-            onClick={() => setMenuOpen(false)}
+            onClick={(e) => { openGmail(e); setMenuOpen(false) }}
           >
             {profile.email}
           </a>

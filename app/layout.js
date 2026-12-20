@@ -120,9 +120,7 @@ export default function RootLayout({ children }) {
               sameAs: [
                 'https://github.com/David-Osas-bot',
                 'https://www.linkedin.com/in/aituayuwa-david-901b9736b/',
-                'https://medium.com/@vaibhavkhushalani',
-                'https://www.instagram.com/vaibhav.create',
-                'https://www.youtube.com/@vaibhav.create',
+                'https://x.com/David07Osas',
               ],
             }),
           }}
