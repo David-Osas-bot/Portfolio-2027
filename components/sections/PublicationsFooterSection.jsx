@@ -350,7 +350,7 @@ export default function PublicationsFooterSection() {
         {/* ── Floating image: starts left, moves to center ── */}
         <div ref={imageWrapRef} className={styles.imageWrap}>
           <Image
-            src="/assets/footer.png"
+            src="/assets/footer03.png"
             alt=""
             fill
             quality={100}

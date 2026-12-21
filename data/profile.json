@@ -161,7 +161,6 @@
       "title": "Building a Real-Time Multiplayer Tic Tac Toe with Next.js & Socket.IO",
       "platform": "Medium",
       "year": "2026",
-      "link": "https://medium.com/@vaibhavkhushalani/building-a-real-time-multiplayer-tic-tac-toe-with-next-js-socket-io-open-source-fc0804a940a5",
       "desc": "Deep dive into building a real-time multiplayer game using WebSockets and a server-authoritative architecture. Covers room-based communication, state synchronization, and handling real-time events using Socket.IO."
     },
     {
@@ -169,7 +168,6 @@
       "title": "Optimizing Node.js Performance with Clustering",
       "platform": "Medium",
       "year": "2025",
-      "link": "https://medium.com/@vaibhavkhushalani/optimizing-node-js-performance-with-clustering-88e5a9651c9b",
       "desc": "Explains how to improve Node.js performance using clustering to utilize multi-core systems. Covers process management, scaling strategies, and performance optimization techniques."
     },
     {
@@ -177,7 +175,6 @@
       "title": "Stripe Subscriptions Simplified with React & Node.js",
       "platform": "Medium",
       "year": "2024",
-      "link": "https://medium.com/@vaibhavkhushalani/stripe-subscriptions-simplified-boosting-revenue-with-react-and-node-js-c3467169b5d7",
       "desc": "Guide to implementing subscription-based payment systems with Stripe. Covers billing flows, recurring payments, and integration with full-stack applications."
     },
     {
@@ -185,7 +182,6 @@
       "title": "ArtGenio Creator Hub - Building AI-Powered Content Tools",
       "platform": "Medium",
       "year": "2026",
-      "link": "https://medium.com/@vaibhavkhushalani/artgenio-creator-hub-197ad615f4d3",
       "desc": "Explains the architecture and implementation of an AI-powered creator platform, including prompt generation, content tools, and integration with modern AI APIs."
     }
   ],
