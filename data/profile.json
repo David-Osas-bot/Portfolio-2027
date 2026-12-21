@@ -133,28 +133,9 @@
       ],
       "desc": "Subscription-based food platform built for the Nigerian market, letting individuals, families, and organizations subscribe to flexible monthly meal plans tailored to their budget and diet. Features a customer dashboard with order tracking and wallet balance, restaurant and dish search, planned delivery scheduling, and secure naira payments through Paystack."
     },
-    {
-      "id": 2,
-      "title": "Sandwich AI",
-      "subtitle": "Restaurant Operations Platform",
-      "type": "SaaS",
-      "link": "https://sandwichai.co/",
-      "image": "/assets/project-sandwichai.png",
-      "tech": [
-        "React",
-        "TypeScript",
-        "Tailwind CSS",
-        "Java (Spring Boot)",
-        "Kubernetes",
-        "MinIO",
-        "Paystack",
-        "AWS"
-      ],
-      "desc": "Unified restaurant operations platform that brings procurement, stock control, processing, kitchen and prep, POS, finance, and HR into a single real-time system, so every department works from the same source of truth. Includes cost analytics, multi-step approval workflows, and integrated payments through Paystack."
-    },
 
     {
-      "id": 3,
+      "id": 2,
       "title": "Zana",
       "subtitle": "Project Management System",
       "type": "SaaS",
